@@ -155,6 +155,8 @@ window.setInterval(updateCountdown, 1000);
     { cls: "particle-star", chars: ["✦", "✧", "★", "✴", "⋆", "✫"] },
     { cls: "particle-hot",  chars: ["✸", "✹", "✺", "❋", "✾", "✻"] },
     { cls: "particle-dot",  chars: [""]  },
+    { cls: "particle-flower", chars: ["🌸", "🌺", "🌻", "🌷", "🌹", "🌼"] },
+    { cls: "particle-heart", chars: ["❤️", "💖", "💕", "💗", "💓", "💘"] },
   ];
 
   function spawnParticle() {
