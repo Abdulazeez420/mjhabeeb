@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nikah Invitation | P. ஹபீப் ரகுமான் &amp; S. ஆசியான் திஷ்ஷாத்</title>
+    <meta
+      name="description"
+      content="A responsive single-page nikah invitation with countdown, calendar actions, and map location."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Marcellus&family=Noto+Sans+Tamil:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☾</text></svg>" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero-card" id="home">
+        <div class="ornament ornament-left"></div>
+        <div class="ornament ornament-right"></div>
+        <p class="eyebrow">Bismillahir Rahmanir Rahim</p>
+        <p class="eyebrow tamil">நிக்காஹ் (திருமண) அழைப்பிதழ்</p>
+        <h1>We invite you to celebrate the Nikah of</h1>
+
+        <div class="couple-grid" aria-label="Bride and groom names">
+          <article class="name-card">
+            <span class="role">Groom</span>
+            <h2>P. ஹபீப் ரகுமான்</h2>
+            <p>Habib Rahman</p>
+          </article>
+          <div class="divider-mark" aria-hidden="true">
+            <span></span>
+            <span class="crescent">☾</span>
+            <span></span>
+          </div>
+          <article class="name-card">
+            <span class="role">Bride</span>
+            <h2>S. ஆசியான் திஷ்ஷாத்</h2>
+            <p>Aasiyan Thishshath</p>
+          </article>
+        </div>
+
+        <div class="event-chips">
+          <div class="chip">
+            <span class="chip-label">Date</span>
+            <strong>24 May 2026</strong>
+          </div>
+          <div class="chip">
+            <span class="chip-label">Time</span>
+            <strong>10:30 AM - 11:30 AM</strong>
+          </div>
+          <div class="chip">
+            <span class="chip-label">Place</span>
+            <strong>Tenkasi, Tamil Nadu</strong>
+          </div>
+        </div>
+
+        <div class="action-row">
+          <button class="action-button primary" id="downloadCalendar" type="button">
+            Add to Calendar
+          </button>
+          <a class="action-button" id="googleCalendar" href="#details">Google Calendar</a>
+          <a class="action-button" id="openMaps" href="#location">Open Map</a>
+        </div>
+      </header>
+
+      <main>
+        <section class="countdown-section reveal" aria-labelledby="countdown-title">
+          <div>
+            <p class="section-tag">Countdown</p>
+            <h3 id="countdown-title">A blessed beginning is getting closer</h3>
+            <p class="section-copy">
+              Join us in prayer, joy, and togetherness as the nikah day approaches.
+            </p>
+          </div>
+
+          <div class="countdown-grid" id="countdown" aria-live="polite">
+            <article class="count-card">
+              <strong id="days">00</strong>
+              <span>Days</span>
+            </article>
+            <article class="count-card">
+              <strong id="hours">00</strong>
+              <span>Hours</span>
+            </article>
+            <article class="count-card">
+              <strong id="minutes">00</strong>
+              <span>Minutes</span>
+            </article>
+            <article class="count-card">
+              <strong id="seconds">00</strong>
+              <span>Seconds</span>
+            </article>
+          </div>
+        </section>
+
+        <section class="details-section reveal" id="details">
+          <div class="section-heading">
+            <p class="section-tag">Invitation Details</p>
+            <h3>Nikah ceremony, family blessings, and shared celebration</h3>
+          </div>
+
+          <div class="detail-grid">
+            <article class="detail-card">
+              <h4>Ceremony</h4>
+              <p>Sunday, 24 May 2026</p>
+              <p>10:30 AM to 11:30 AM</p>
+              <p>Followed by lunch and family greetings</p>
+            </article>
+
+            <article class="detail-card">
+              <h4>Families</h4>
+              <p>With the prayers and blessings of both families, we request your gracious presence.</p>
+              <p class="tamil">அன்புடன் வருகை தந்து மணமக்களை வாழ்த்திடுமாறு அன்புடன் அழைக்கிறோம்.</p>
+            </article>
+
+            <article class="detail-card">
+              <h4>Dress & Mood</h4>
+              <p>Traditional attire is warmly welcome.</p>
+              <p>Come celebrate with duas, warmth, and togetherness.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="story-section reveal">
+          <div class="section-heading compact">
+            <p class="section-tag">Order of the Day</p>
+            <h3>A simple flow for your visit</h3>
+          </div>
+
+          <div class="timeline">
+            <article class="timeline-item">
+              <span>10:00 AM</span>
+              <div>
+                <h4>Guest Arrival</h4>
+                <p>Welcome drinks, greetings, and seating.</p>
+              </div>
+            </article>
+            <article class="timeline-item">
+              <span>10:30 AM</span>
+              <div>
+                <h4>Nikah Ceremony</h4>
+                <p>The solemnization begins with duas and blessings.</p>
+              </div>
+            </article>
+            <article class="timeline-item">
+              <span>11:30 AM</span>
+              <div>
+                <h4>Lunch & Wishes</h4>
+                <p>Meet the couple, share your wishes, and celebrate together.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="location-section reveal" id="location">
+          <div class="section-heading compact">
+            <p class="section-tag">Location</p>
+            <h3>Find the venue quickly on your phone</h3>
+          </div>
+
+          <div class="location-grid">
+            <article class="location-card">
+              <h4>Venue Address</h4>
+              <p id="venueName">Nikah Ceremony</p>
+              <p id="venueAddress">Masjithur Rahman Jummah Mosque, Tenkasi, Tamil Nadu 627812</p>
+              <p class="venue-sub-label">Lunch Venue</p>
+              <p id="lunchAddress">Masjid Mubarak Ifdhar Hall, X84F+H5Q, Sornapuram Street, Tenkasi, Tamil Nadu 627814</p>
+              <div class="location-actions">
+                <a class="action-button primary" id="openMapsSecondary" href="#">Navigate Now</a>
+                <button class="action-button" id="copyAddress" type="button">Copy Address</button>
+              </div>
+            </article>
+
+            <div class="map-frame">
+              <iframe
+                id="mapEmbed"
+                title="Wedding location map"
+                loading="lazy"
+                allowfullscreen
+                allow="fullscreen"
+                referrerpolicy="no-referrer-when-downgrade"
+                src="https://www.google.com/maps?q=8.961318335051178,77.31925478695543&z=17&output=embed"
+              ></iframe>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer reveal">
+        <p>May Allah bless this union with mercy, peace, and barakah.</p>
+        <p class="footer-note">Designed by Abdul Azeez</p>
+      </footer>
+    </div>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
